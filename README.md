@@ -2,7 +2,7 @@
 
 ---
 
-**Source Repository:**  
+**Source Repository and Commit Reference:**  
 https://github.com/0xriyadh/chicken-coop/commit/f5cd19df4b683cb0fa455e42a922b1626d4550f9
 
 **Note:**  
