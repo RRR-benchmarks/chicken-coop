@@ -1,3 +1,15 @@
+# **PROVENANCE NOTICE**
+
+---
+
+**Source Repository:**  
+https://github.com/0xriyadh/chicken-coop/commit/f5cd19df4b683cb0fa455e42a922b1626d4550f9
+
+**Note:**  
+To comply with double-blind review requirements, this fork’s commit history was anonymized. The transformed and instrumented codes included in this repository were produced from this reference commit.
+
+---
+
 # BRAC University Classroom Availability App (Chicken Coop)
 
 This is an open-source web application developed to help the students of BRAC University to check the availability of classrooms at a particular day and time.
